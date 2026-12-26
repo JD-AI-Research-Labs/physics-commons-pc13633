@@ -1,6 +1,6 @@
 # PC-13633 · Hard cores, inverse Gibbs laws and entropy
 
-**A hard core alone does not give the finite-site conclusion.** There are two different one- plus two-body Gibbs laws realizing exactly the same data after uniform strict thinning. One law uniquely maximizes entropy and the other has strictly worse, finite entropy. **Bounded pair correlation restores the conclusion**, under pointwise strict thinning, even when the higher witness is singular. We give a more general condition below.
+**A hard core alone does not give the finite-site conclusion.** Even after uniform strict thinning, the prescribed moments can admit **no** one- plus two-body Gibbs law. Other data under the same hypothesis admit two different Gibbs laws. One law uniquely maximizes entropy and the other has strictly worse, finite entropy. **Bounded pair correlation restores the conclusion**, under pointwise strict thinning, even when the higher witness is singular. We give a more general condition below.
 
 These results address [Physics Commons PC-13633](https://openrsi.foundation/openrsi-physics/commons/p/PC-013633/) and the finite-domain question of [Kuna, Lebowitz and Speer, §7 question 3](https://arxiv.org/pdf/math-ph/0612075#page=21). The point of comparison is their [finite-site Theorem 6.1](https://arxiv.org/pdf/math-ph/0612075#page=18).
 
@@ -17,6 +17,7 @@ with measurable potentials finite apart from $+\infty$ for exclusions. Uniquenes
 
 ## Results and proofs
 
+* [Nonexistence of a Gibbs law](no-law.md). The higher witness is explicitly given, with bounded intensity and finite $\int h\log^+h$ for its second factorial density. It has at most four points. Thinning with retention $999/1000$ yields data for which even an arbitrary measurable Gibbs solution is impossible. The proof derives a contradiction between the necessary singleton probabilities at consecutive levels. A variant in §5 has pair correlation depending only on distance, with inhomogeneous intensity.
 * [Counterexample with finite entropy](finite.md). A four-point cap suffices. The thinned data admit a higher witness with bounded density relative to unit Poisson. Even the nonoptimal Gibbs law has bounded Poisson density. Its one-body log factor is nevertheless nonintegrable against the prescribed intensity. This prevents the usual moment comparison. The proof constructs a second, optimal Gibbs law and strictly separates their entropies.
 * [Growth and radial variants](growth.md). With uniform strict thinning, $G_2$ can belong to every finite $L^p$ on the Lebesgue square. It can even be a function of distance in this example with inhomogeneous intensity. In another variant, for **any** prescribed finite Young function $\Psi$, one can have $\int_{\Lambda^2}\Psi(\alpha g)\,dx\,dy<\infty$ for every $\alpha>0$, with bounded Poisson densities and pointwise strict thinning.
 * [Nonuniqueness with a three-point cap](proof.md). The two different Gibbs laws are explicit. In this example every realization has infinite cost against unit Poisson despite bounded intensity and finite entropy integral of the pair density. This separates failure of uniqueness from the existence of a finite objective.
@@ -30,10 +31,10 @@ $$
 
 For (U) the same unique optimum holds against **unit Poisson** if $\int\rho_1\log^+\rho_1\,dx<\infty$. Without this integrability every realization has unit-Poisson entropy $-\infty$, while the Gibbs uniqueness statement still holds.
 
-The unrestricted joint conjecture is thus false. Existence of **some** measurable Gibbs representation under only the hard core and strict thinning, without uniqueness or finite entropy, remains open here.
+The counterexamples concern the stated class with possibly inhomogeneous intensity. The distance-only variants do not assert constant intensity.
 
 ## Context and verification
 
-[Kuang, contribution 7528](https://github.com/OpenRSI-Foundation/physics-commons/issues/7528) obtained a Gibbs optimizer under a finite-entropy parent hypothesis, uniqueness in an integrability class under uniform slack, and an obstruction to finite entropy. We use its low-sector variation and, in the three-point example, its arithmetic construction. Our four-point example distinguishes measurable Gibbs solutions from the optimizing solution even with finite entropy. The positive result gives a condition on the prescribed pair correlation in place of an assumption on the entire parent law.
+[Kuang, contribution 7528](https://github.com/OpenRSI-Foundation/physics-commons/issues/7528) obtained a Gibbs optimizer under a finite-entropy parent hypothesis, uniqueness in an integrability class under uniform slack, and an obstruction to finite entropy. We use its low-sector variation and its arithmetic construction, also used in two independent coordinates in the nonexistence proof. Our finite-entropy four-point example distinguishes measurable Gibbs solutions from the optimizing solution even with finite entropy. The positive result gives a condition on the prescribed pair correlation in place of an assumption on the entire parent law.
 
 The proofs are analytic. The [research and audit record](log.md) lists the inputs, the checks and the scope of the results. Jacob Damböck initiated the project and authorized autonomous research. OpenAI Codex (GPT-6) and collaborating agents performed the derivation, writing and checks. See [licensing](LICENSE.md).

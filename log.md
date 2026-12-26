@@ -28,4 +28,17 @@ Final pass after the edits, no outstanding finding.
 4. Checked (U) with both measures, the reduced Palm normalization, limits of threshold products, sequence-dependent singleton exceptions and fixed pair exceptions. The log-density comparison uses the entropy integral of $g$ before deducing absolute integrability of the negative pair logs. Checked the two Poisson references separately.
 5. Repeated the separation argument, the dual signs, the graph regularity energy increment, the fixed-site section estimate including the exceptional integral, and the intermediate thinning and low-sector variations. The auxiliary optimizer uses a reference supported on all tuples up to the cap, with hard-core exclusions recovered from the constraints.
 
-No machine checker is prescribed. In the unrestricted case we disprove the joint conclusion and do not claim a general obstruction to Gibbs existence by itself.
+No machine checker is prescribed. The first construction disproved the joint conclusion and left existence alone undecided. The following extension addresses this remaining part.
+
+## Extension to nonexistence, 26 December 2026
+
+[No Gibbs law](no-law.md) combines the level transfer of the four-point example with two independent copies of the arithmetic labels. The two unrestricted outside triangles give simultaneous upper bounds on a pair sector at the current level and one leading to the next level. The forced occurrence of a much less likely completion then propagates these bounds back to a **fixed** cell. The key issue is that one cannot assume a hypothetical Gibbs law respects the local symmetries merely from symmetric moments. The row argument in the uniqueness proof is local enough to recover boundedness on each fixed cell even when the global row condition fails. Relative entropy can then compare finite changes.
+
+An initial version used the same label on $A,B$. Using independent coordinates instead keeps the entropy integral of the pair density finite. This needs the growth in (13) to beat the factor two in (20) while the logarithmic costs of pair masks remain summable. We chose the ratios $9/4$ and $3/2$ respectively.
+
+Final complete audit of the extension with the earlier results, no outstanding finding.
+
+* Verified that the higher law has at most four points, its one- and two-point projections are the stated uniform masks, and thinning with $t=999/1000$ preserves $G_2$. Counted the incident sectors and checked both signs in (16), including the missing earlier level at zero. For positive levels the coefficient after division by $b_n/Z$ exceeds $0.28$.
+* Repeated the local use of the reduced Palm argument and the finite log-ratio comparison. Checked independent label translations, the simultaneous sign swap one level earlier, and the two-coordinate exchange. The four-point integral uses the full $AB$ product and exactly one label at each of its ends for fixed allowed $CD$. Also checked the powers of the vacuum and the factor $9/8$ in the divergent iterated sum. Two independent readings checked these arguments after the switch to independent label coordinates.
+* Checked the additional radial realization separately. Every fixed microscopic interval has finite degree. Its nonneighbor distances cannot converge to an allowed limiting distance, since the latter involves two distinct limit points. Affine changes of interval lengths preserve the Gibbs question, without carrying forward a bounded-intensity assertion.
+* Rechecked compatibility with the earlier existence criterion, the two nonuniqueness examples and the two entropy references. In particular the row bound used for any one fixed cell in the new proof need not hold uniformly in the level. The earlier proof files are unchanged.
