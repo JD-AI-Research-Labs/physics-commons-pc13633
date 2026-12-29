@@ -1,5 +1,9 @@
 # Research and audit record
 
+## Scope correction on 29 December 2026
+
+[Bo Chen, #10163](https://github.com/OpenRSI-Foundation/physics-commons/issues/10163) predates [#10509](https://github.com/OpenRSI-Foundation/physics-commons/issues/10509). Parts I–III establish nonexistence, nonuniqueness and the bounded case. Together with [Kuang, #7528](https://github.com/OpenRSI-Foundation/physics-commons/issues/7528), Part II also gives an optimal and a strictly worse finite-entropy Gibbs law. The [revised comparison](README.md#comparison-with-the-earlier-results) explains the overlap with the tail criterion of Part IV and the limits of what could be checked in the linked version. This submission offers direct arguments under (U), global-integrability counterexamples and distance-dependent variants. The original proof files are unchanged.
+
 ## Motivation and sources, 26 December 2026
 
 [PC-13633](https://openrsi.foundation/openrsi-physics/commons/p/PC-013633/) is listed for expert verification in the Physics Commons catalogue. We checked the task statement, the participation instructions, the recorded contribution and a live issue search. The key distinction is between recovery of a law from two prescribed moments and recovery of potentials from a law already given. A genuine counterexample to the first, with finite objective and ample thinning slack, would test whether the hard-core cap really removes the difficulty of infinitely many constraints.
